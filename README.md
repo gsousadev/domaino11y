@@ -1,59 +1,65 @@
-# domaino11y
+# domainO11y (Do11y)
 
-**Domain-oriented observability as code.** Dashboards, alerts and runbooks organized by business domain and written in the domain's own language, not by microservice.
+**Observabilidade orientada a domínio, como código.** Dashboards, alertas e runbooks organizados por domínio de negócio e escritos na linguagem do domínio, e não por microsserviço.
 
-> Status: concept stage. Nothing here is production-ready yet. The roadmap below shows what comes next.
+> *Domain-oriented observability as code. Dashboards, alerts and runbooks organized by business domain and written in the domain's own language. Documentation is in Brazilian Portuguese for now.*
 
-## Why
+> Status: conceito. Nada aqui está pronto para produção. Veja o [roadmap](docs/roadmap.md).
 
-Most observability setups mirror the deployment topology: one dashboard per service, one alert per pod. Product teams, however, think in domains (orders, checkout, onboarding). When a customer flow breaks, nobody can see which part of the domain is failing or what to do about it.
+## Por que existe
 
-domaino11y proposes a small set of conventions that make observability speak the domain's [ubiquitous language](https://martinfowler.com/bliki/UbiquitousLanguage.html) (DDD), and tooling that keeps those conventions honest in CI.
+A maior parte das configurações de observabilidade espelha a topologia de deploy: um dashboard por serviço, um alerta por pod. Os times de produto, porém, pensam em domínios (pedidos, checkout, cadastro). Quando um fluxo do cliente quebra, ninguém enxerga qual parte do domínio está falhando nem o que fazer a respeito.
 
-## Core ideas
+O Do11y propõe um conjunto pequeno de convenções que fazem a observabilidade falar a [linguagem ubíqua](https://martinfowler.com/bliki/UbiquitousLanguage.html) do domínio (DDD), e ferramentas que mantêm essas convenções honestas no CI e medem se a adoção está funcionando.
 
-### Three pillars, always together
-| Pillar | Purpose |
-| --- | --- |
-| Dashboard | See the problem |
-| Alert | Be notified when it matters |
-| Runbook | Know how to act |
+## O ecossistema
 
-A dashboard without an alert and a runbook is decoration.
-
-### Three levels per domain
-| Level | Question it answers | Examples |
+| Peça | O que é | Status |
 | --- | --- | --- |
-| N1 · Technical | Is it up and healthy? | Availability, latency, error rate |
-| N2 · Functionality | Do the capabilities work? | Success rate per use case or endpoint |
-| N3 · Business | Is the domain delivering value? | Conversion, funnel steps, throughput |
+| [**Do11y Framework**](docs/framework/README.md) | A metodologia: princípios, conceitos estratégicos (domínios, níveis, maturidade, adoção) e táticos (taxonomia, pilares, alertas, runbooks, telemetria). | Documentado |
+| [**Do11y Scorecard**](docs/scorecard/README.md) | O ferramental que mede o uso e a eficiência da adoção do framework nos times e na organização: lê os artefatos nos backends de observabilidade, valida taxonomia e conteúdo e calcula a maturidade. | Conceito |
 
-### Naming taxonomy
-Every artifact follows a predictable name, so humans, tools and AI agents can find and validate it:
+Outras peças previstas (implementação de referência, catálogo de métricas, agente de IA) estão no [roadmap](docs/roadmap.md).
+
+## Ideias centrais, em uma página
+
+**Três pilares, sempre juntos.** Dashboard (ver o problema), alerta (ser acionado quando importa) e runbook (saber agir). Um dashboard sem alerta e sem runbook é decoração.
+
+**Três níveis por domínio.**
+
+| Nível | Pergunta | Exemplos |
+| --- | --- | --- |
+| N1 · Técnico | Está de pé e saudável? | Disponibilidade, latência, taxa de erro |
+| N2 · Funcionalidade | As capacidades funcionam? | Taxa de sucesso por caso de uso ou endpoint |
+| N3 · Negócio | O domínio está entregando valor? | Conversão, etapas do funil, throughput de negócio |
+
+**Taxonomia de nomes.** Todo artefato tem um nome previsível, para que pessoas, ferramentas e agentes de IA consigam encontrá-lo e validá-lo:
 
 ```
-[Domain][Subdomain][Level] Name
+[Do11y][Domínio][Subdomínio][Nível] Nome
 ```
 
-For example: `[Orders][Checkout][N2] Payment authorization success rate`.
+Por exemplo: `[Do11y][Pedidos][Checkout][N2] Taxa de sucesso da autorização de pagamento`.
 
-### Maturity levels
-Teams progress through levels (Bronze → Silver → Gold → Diamond) instead of copying dashboards they don't understand.
+**Maturidade por medalhas.** Os times evoluem por níveis (Bronze → Prata → Ouro → Diamante), em vez de copiar dashboards que não entendem.
 
-## Roadmap
+## Mapa da documentação
 
-| Version | Scope |
-| --- | --- |
-| v0 | This README: concept, conventions and roadmap |
-| v0.1 | Example TypeScript service (Fastify) instrumented with OpenTelemetry; Prometheus, Tempo and Grafana via docker compose; N1/N2/N3 dashboards, alerts and runbooks versioned as code; GitHub Actions with lint, tests and a taxonomy validator that fails PRs breaking the conventions |
-| v0.2 | An AI agent that drafts dashboards and alerts from a domain description; CI validates its output; the agent itself is traced end to end |
-
-The guiding principle for v0.2: **AI generates, the pipeline audits, observability proves.**
+- [Visão e princípios](docs/visao.md)
+- [Do11y Framework](docs/framework/README.md)
+- [Do11y Scorecard](docs/scorecard/README.md)
+- [RFCs](docs/rfcs/README.md)
+- [Roadmap](docs/roadmap.md)
+- [Glossário](docs/glossario.md)
 
 ## Stack
 
-Vendor-neutral by design: [OpenTelemetry](https://opentelemetry.io/), [Prometheus](https://prometheus.io/), [Grafana](https://grafana.com/oss/grafana/) and [Tempo](https://grafana.com/oss/tempo/). The conventions are meant to apply to any backend.
+Neutro de fornecedor por desenho. A implementação de referência usa [OpenTelemetry](https://opentelemetry.io/), [Prometheus](https://prometheus.io/), [Grafana](https://grafana.com/oss/grafana/) e [Tempo](https://grafana.com/oss/tempo/), mas as convenções valem para qualquer backend.
 
-## License
+## Sobre o nome
 
-To be defined.
+*domainO11y* junta *domain* (DDD) e *o11y* (observabilidade). A abreviação **Do11y** é um easter egg para quem cresceu tomando Dolly. 🥤
+
+## Licença
+
+A definir.
