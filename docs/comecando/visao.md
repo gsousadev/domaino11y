@@ -27,11 +27,11 @@ O objetivo é tornar a observabilidade **compreensível, acionável e alinhada a
 1. **Orientado a domínio.** O domínio de negócio é o eixo de organização, não a topologia de deploy.
 2. **Democrático.** Quem não conhece a arquitetura deve entender o que está sendo monitorado.
 3. **Aprender fazendo (anti *cargo cult*).** Cada artefato tem um porquê explícito; copiar sem entender não conta como adoção.
-4. **Adoção incremental.** Nenhum time precisa adotar tudo de uma vez. A [maturidade](framework/maturidade.md) dá o caminho.
+4. **Adoção incremental.** Nenhum time precisa adotar tudo de uma vez. A [maturidade](../conceitos/maturidade.md) dá o caminho.
 5. **Pilares inseparáveis.** Dashboard, alerta e runbook nascem juntos.
 6. **Como código.** Artefatos versionados, revisados em PR e validados no CI.
 7. **Neutro de fornecedor.** As convenções valem para qualquer backend; a implementação de referência usa ferramentas abertas.
-8. **Medível.** A adoção é medida por ferramenta ([Scorecard](scorecard/README.md)), não por opinião.
+8. **Medível.** A adoção é medida por ferramenta ([Scorecard](../scorecard/index.md)), não por opinião.
 
 ## Estratégico e tático
 
@@ -40,7 +40,7 @@ O framework separa dois planos:
 - **Estratégico:** por que e o quê. Visão, domínios, níveis, maturidade e estratégia de adoção. Conversa com liderança, produto e arquitetura.
 - **Tático:** como. Taxonomia, templates de dashboards, alertas e runbooks, padrão de telemetria e design doc. Conversa com quem implementa.
 
-Veja o [índice do framework](framework/README.md).
+Veja o [índice do framework](./framework.md).
 
 ## Evolução prevista
 

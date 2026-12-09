@@ -1,6 +1,6 @@
 # Exemplo completo: Pedidos › Checkout
 
-Domínio fictício de um e-commerce, do mapa até a medalha Ouro. Este exemplo é a base da implementação de referência prevista no [roadmap](../roadmap.md).
+Domínio fictício de um e-commerce, do mapa até a medalha Ouro. Este exemplo é a base da implementação de referência prevista no [roadmap](../comunidade/roadmap.md).
 
 ## 1. Mapa
 

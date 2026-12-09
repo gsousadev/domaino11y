@@ -16,7 +16,7 @@
 | **P2** | Impacto parcial ou degradação relevante | Tratar no horário comercial do mesmo dia, ou acionar plantão se piorar |
 | **P3** | Tendência ou risco, sem impacto ao cliente ainda | Criar tarefa, revisar na rotina do time |
 
-A severidade faz parte do nome do alerta (ver [taxonomia](taxonomia.md)) e define o canal (pager, canal do time, fila de tarefas). Organizações sem operação 24/7 podem não ter P1 fora do horário; o importante é que a regra seja explícita.
+A severidade faz parte do nome do alerta (ver [taxonomia](../referencia/taxonomia.md)) e define o canal (pager, canal do time, fila de tarefas). Organizações sem operação 24/7 podem não ter P1 fora do horário; o importante é que a regra seja explícita.
 
 ## Tipos de detecção
 

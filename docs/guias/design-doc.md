@@ -1,6 +1,6 @@
 # Design doc simplificado
 
-Um documento curto, por domínio ou subdomínio, que planeja a observabilidade antes de construir. Fica versionado junto com os artefatos e é a fonte que o [Scorecard](../scorecard/README.md) usa para os critérios que não dá para inferir dos backends.
+Um documento curto, por domínio ou subdomínio, que planeja a observabilidade antes de construir. Fica versionado junto com os artefatos e é a fonte que o [Scorecard](../scorecard/index.md) usa para os critérios que não dá para inferir dos backends.
 
 ## Template
 
@@ -49,4 +49,4 @@ O que este domínio faz diferente do padrão, e por quê.
 
 - Curto: se passar de duas páginas, quebre por subdomínio.
 - Revisado a cada mudança relevante do domínio ou a cada ciclo de planejamento.
-- Mudança de padrão do framework não vai no design doc; vai em [RFC](../rfcs/README.md).
+- Mudança de padrão do framework não vai no design doc; vai em [RFC](../comunidade/rfcs/index.md).

@@ -4,7 +4,9 @@
 
 > *Domain-oriented observability as code. Dashboards, alerts and runbooks organized by business domain and written in the domain's own language. Documentation is in Brazilian Portuguese for now.*
 
-> Status: conceito. Nada aqui está pronto para produção. Veja o [roadmap](docs/roadmap.md).
+> Status: conceito. Nada aqui está pronto para produção. Veja o [roadmap](docs/comunidade/roadmap.md).
+
+📖 **Documentação:** https://gsousadev.github.io/domaino11y/
 
 ## Por que existe
 
@@ -16,10 +18,10 @@ O Do11y propõe um conjunto pequeno de convenções que fazem a observabilidade 
 
 | Peça | O que é | Status |
 | --- | --- | --- |
-| [**Do11y Framework**](docs/framework/README.md) | A metodologia: princípios, conceitos estratégicos (domínios, níveis, maturidade, adoção) e táticos (taxonomia, pilares, alertas, runbooks, telemetria). | Documentado |
-| [**Do11y Scorecard**](docs/scorecard/README.md) | O ferramental que mede o uso e a eficiência da adoção do framework nos times e na organização: lê os artefatos nos backends de observabilidade, valida taxonomia e conteúdo e calcula a maturidade. | Conceito |
+| [**Do11y Framework**](docs/comecando/framework.md) | A metodologia: princípios, conceitos estratégicos (domínios, níveis, maturidade, adoção) e táticos (taxonomia, pilares, alertas, runbooks, telemetria). | Documentado |
+| [**Do11y Scorecard**](docs/scorecard/index.md) | O ferramental que mede o uso e a eficiência da adoção do framework nos times e na organização: lê os artefatos nos backends de observabilidade, valida taxonomia e conteúdo e calcula a maturidade. | Conceito |
 
-Outras peças previstas (implementação de referência, catálogo de métricas, agente de IA) estão no [roadmap](docs/roadmap.md).
+Outras peças previstas (implementação de referência, catálogo de métricas, agente de IA) estão no [roadmap](docs/comunidade/roadmap.md).
 
 ## Ideias centrais, em uma página
 
@@ -45,12 +47,15 @@ Por exemplo: `[Do11y][Pedidos][Checkout][N2] Taxa de sucesso da autorização de
 
 ## Mapa da documentação
 
-- [Visão e princípios](docs/visao.md)
-- [Do11y Framework](docs/framework/README.md)
-- [Do11y Scorecard](docs/scorecard/README.md)
-- [RFCs](docs/rfcs/README.md)
-- [Roadmap](docs/roadmap.md)
-- [Glossário](docs/glossario.md)
+A documentação é publicada como site em https://gsousadev.github.io/domaino11y/ (fonte em [`docs/`](docs/)). Para rodar localmente: `npm ci && npm run docs:dev`.
+
+
+- [Visão e princípios](docs/comecando/visao.md)
+- [Do11y Framework](docs/comecando/framework.md)
+- [Do11y Scorecard](docs/scorecard/index.md)
+- [RFCs](docs/comunidade/rfcs/index.md)
+- [Roadmap](docs/comunidade/roadmap.md)
+- [Glossário](docs/referencia/glossario.md)
 
 ## Stack
 

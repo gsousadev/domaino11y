@@ -3,7 +3,7 @@
 Todo artefato do Do11y tem um nome previsível. O padrão serve a três leitores:
 
 - **Pessoas:** acham o dashboard certo pela busca, sem conhecer a arquitetura.
-- **Ferramentas:** o [Scorecard](../scorecard/README.md) e os validadores de CI descobrem e auditam os artefatos pelo nome.
+- **Ferramentas:** o [Scorecard](../scorecard/index.md) e os validadores de CI descobrem e auditam os artefatos pelo nome.
 - **Agentes de IA:** geram e validam artefatos com uma regra explícita.
 
 ## Padrão
@@ -30,7 +30,7 @@ Todo artefato do Do11y tem um nome previsível. O padrão serve a três leitores
 | Runbook | `[Do11y][Domínio][Subdomínio] R-NN Nome` (mesmo nome do alerta que atende) | `[Do11y][Pedidos][Checkout] R-01 Conversão abaixo do esperado` |
 | SLO | `[Do11y][Domínio][Subdomínio][Nível] SLO Nome` | `[Do11y][Pedidos][Checkout][N2] SLO Autorização de pagamento` |
 
-Severidades: `P1`, `P2`, `P3`, ver [alertas](alertas.md#severidade).
+Severidades: `P1`, `P2`, `P3`, ver [alertas](../guias/alertas.md#severidade).
 
 ## Regras
 
@@ -48,4 +48,4 @@ A regra é verificável por expressão regular. Uma versão de referência para 
 ^\[Do11y\](\[[^\[\]]+\])?\[[^\[\]]+\]\[[^\[\]]+\]\[(N1|N2|N3|BIZ)\](\[(P1|P2|P3)\])? .+$
 ```
 
-O validador de CI previsto no [roadmap](../roadmap.md) aplica essa regra aos artefatos versionados no repositório e falha o PR que a quebra. O Scorecard aplica a mesma regra aos artefatos que já estão nos backends.
+O validador de CI previsto no [roadmap](../comunidade/roadmap.md) aplica essa regra aos artefatos versionados no repositório e falha o PR que a quebra. O Scorecard aplica a mesma regra aos artefatos que já estão nos backends.

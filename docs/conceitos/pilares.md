@@ -20,13 +20,13 @@ Um bom dashboard:
 - Permite identificar o problema sem navegação extensa.
 - Permite correlacionar tipos de dados diferentes (métricas, logs, traces, eventos de deploy).
 
-Detalhes em [dashboards](dashboards.md).
+Detalhes em [dashboards](../guias/dashboards.md).
 
 ## Alertas
 
 Notificações proativas sobre desvios e anomalias **persistentes**. Regra central: **o alerta usa a mesma consulta do painel do dashboard** que mostra o problema. Quem recebe o alerta abre o dashboard e vê exatamente o que disparou.
 
-Detalhes em [alertas](alertas.md).
+Detalhes em [alertas](../guias/alertas.md).
 
 ## Runbooks
 
@@ -37,7 +37,7 @@ Documentação estruturada para resolver o problema com assertividade. Todo runb
 - Ações de correção.
 - Escalonamento.
 
-Detalhes em [runbooks](runbooks.md).
+Detalhes em [runbooks](../guias/runbooks.md).
 
 ## Como os pilares se ligam
 
@@ -50,4 +50,4 @@ flowchart LR
     R -->|link| P
 ```
 
-Os três artefatos compartilham o mesmo nome base na [taxonomia](taxonomia.md), e cada alerta aponta para o dashboard e o runbook. O [Scorecard](../scorecard/README.md) verifica essas ligações.
+Os três artefatos compartilham o mesmo nome base na [taxonomia](../referencia/taxonomia.md), e cada alerta aponta para o dashboard e o runbook. O [Scorecard](../scorecard/index.md) verifica essas ligações.
