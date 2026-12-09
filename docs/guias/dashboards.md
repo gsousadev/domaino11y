@@ -7,9 +7,9 @@
 | **Semáforo** | resumo de N1 a N3 | Responder em 5 segundos "está tudo bem?". Verde, amarelo e vermelho por subdomínio ou funcionalidade. Bom para telão de operação. | Operação, plantão |
 | **Troubleshooting** | N1 + N2 | Diagnosticar: saúde técnica, funcionalidades críticas, dependências e cache, com correlação a deploys, logs e traces. | Time dono, plantão |
 | **Negócio do subdomínio** | N3 | Acompanhar os indicadores de negócio do subdomínio e detectar falhas silenciosas. | Time dono, produto |
-| **Negócio (`BIZ`)** | agrega N3 | Leitura executiva de um ou mais subdomínios ([RFC 0001](../rfcs/0001-dashboard-de-negocio-independente.md)). | Produto, liderança |
+| **Negócio (`BIZ`)** | agrega N3 | Leitura executiva de um ou mais subdomínios ([RFC 0001](../comunidade/rfcs/0001-dashboard-de-negocio-independente.md)). | Produto, liderança |
 
-Nem todo subdomínio precisa de todos. O mínimo é o de troubleshooting (N1 + N2); o semáforo e o de negócio entram conforme a [maturidade](maturidade.md).
+Nem todo subdomínio precisa de todos. O mínimo é o de troubleshooting (N1 + N2); o semáforo e o de negócio entram conforme a [maturidade](../conceitos/maturidade.md).
 
 ## Conteúdo mínimo por nível
 

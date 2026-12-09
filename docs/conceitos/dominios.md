@@ -34,7 +34,7 @@ O Do11y estrutura a observabilidade por **domínio** e **subdomínio**, inspirad
 4. **Classifique** cada subdomínio em core, suporte ou genérico.
 5. **Mapeie os componentes técnicos** (APIs, workers, consumidores, jobs, dependências externas) para cada subdomínio. Um componente pode servir a mais de um subdomínio; registre isso.
 6. **Valide com produto.** Se a pessoa de produto não reconhece o nome, ele não é linguagem ubíqua.
-7. **Registre o mapa** no [design doc](design-doc.md) e, quando possível, em código (ver [telemetria](telemetria.md), atributos `do11y.domain` e `do11y.subdomain`).
+7. **Registre o mapa** no [design doc](../guias/design-doc.md) e, quando possível, em código (ver [telemetria](../guias/telemetria.md), atributos `do11y.domain` e `do11y.subdomain`).
 
 ### Exemplo de mapa
 
@@ -49,6 +49,6 @@ O Do11y estrutura a observabilidade por **domínio** e **subdomínio**, inspirad
 | Desafio | Abordagem |
 | --- | --- |
 | Mapear microsserviços para domínios é difícil (serviços que fazem de tudo, nomes técnicos) | Começar com uma documentação simples associando cada componente ao subdomínio que suporta. O mapa imperfeito já melhora a conversa. |
-| Manter a estrutura em ambientes dinâmicos | Definir um fluxo de atualização: novo serviço ou funcionalidade exige atualizar o mapa, os dashboards e os runbooks. O [Scorecard](../scorecard/README.md) detecta artefatos órfãos. |
-| Domínios que atravessam vários times | Cada time é dono dos subdomínios que entrega; o dashboard de domínio agrega os subdomínios (navegação *hub and spoke*, ver [dashboards](dashboards.md)). |
+| Manter a estrutura em ambientes dinâmicos | Definir um fluxo de atualização: novo serviço ou funcionalidade exige atualizar o mapa, os dashboards e os runbooks. O [Scorecard](../scorecard/index.md) detecta artefatos órfãos. |
+| Domínios que atravessam vários times | Cada time é dono dos subdomínios que entrega; o dashboard de domínio agrega os subdomínios (navegação *hub and spoke*, ver [dashboards](../guias/dashboards.md)). |
 | Discussão infinita sobre fronteiras | O objetivo é observabilidade útil, não um modelo de domínio perfeito. Registrar a decisão e seguir; revisar por RFC se doer. |

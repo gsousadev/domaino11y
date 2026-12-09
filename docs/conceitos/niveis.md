@@ -33,13 +33,13 @@ Foco técnico nas funcionalidades que importam. Em vez de "o serviço está bem?
 Métricas personalizadas que mostram se o domínio entrega valor. Normalmente vêm de eventos de domínio ou de contadores instrumentados no código.
 
 - Devem ser reconhecíveis por produto sem tradução.
-- Costumam ter sazonalidade forte (hora do dia, dia da semana, campanhas): alertas de N3 normalmente usam baseline sazonal, ver [alertas](alertas.md).
+- Costumam ter sazonalidade forte (hora do dia, dia da semana, campanhas): alertas de N3 normalmente usam baseline sazonal, ver [alertas](../guias/alertas.md).
 - Detectam falhas silenciosas: tudo verde no N1 e no N2 e, ainda assim, ninguém conclui o checkout.
 
 ## Dashboard de negócio como artefato independente
 
-O N3 técnico (do time) e a visão de negócio (de produto e liderança) têm públicos e ritmos diferentes. Por isso o framework prevê o **dashboard de negócio** (`[BIZ]`) como artefato independente, que agrega métricas de N3 de um ou mais subdomínios numa leitura executiva. Decisão e alternativas em [RFC 0001](../rfcs/0001-dashboard-de-negocio-independente.md).
+O N3 técnico (do time) e a visão de negócio (de produto e liderança) têm públicos e ritmos diferentes. Por isso o framework prevê o **dashboard de negócio** (`[BIZ]`) como artefato independente, que agrega métricas de N3 de um ou mais subdomínios numa leitura executiva. Decisão e alternativas em [RFC 0001](../comunidade/rfcs/0001-dashboard-de-negocio-independente.md).
 
 ## Níveis não são maturidade
 
-Os níveis dizem **o que** se observa; a [maturidade](maturidade.md) diz **quão bem** o time faz isso. Um time pode ter N3 mal feito (medalha baixa) ou N1 e N2 impecáveis com alertas e runbooks (medalha melhor). A maturidade cobra os níveis progressivamente.
+Os níveis dizem **o que** se observa; a [maturidade](./maturidade.md) diz **quão bem** o time faz isso. Um time pode ter N3 mal feito (medalha baixa) ou N1 e N2 impecáveis com alertas e runbooks (medalha melhor). A maturidade cobra os níveis progressivamente.

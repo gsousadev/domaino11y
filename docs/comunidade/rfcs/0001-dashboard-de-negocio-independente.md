@@ -15,7 +15,7 @@ Misturar as duas coisas no mesmo artefato deixa o dashboard do time poluído e o
 
 ## Proposta
 
-1. Criar o nível `BIZ` na [taxonomia](../framework/taxonomia.md): `[Do11y][Domínio][Subdomínio ou Geral][BIZ] Nome`.
+1. Criar o nível `BIZ` na [taxonomia](../../referencia/taxonomia.md): `[Do11y][Domínio][Subdomínio ou Geral][BIZ] Nome`.
 2. O dashboard `BIZ` **consome** métricas de N3 já instrumentadas; ele não define métricas próprias.
 3. O N3 continua existindo no dashboard do subdomínio, com foco em detecção (o que alerta).
 4. O dashboard `BIZ` pode agregar vários subdomínios e usa navegação *hub and spoke* para os dashboards dos times.

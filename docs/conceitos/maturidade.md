@@ -2,7 +2,7 @@
 
 A maturidade é **gamificada por medalhas**. Ela dá aos times um caminho incremental e uma linguagem para conversar com a liderança sobre onde estão e aonde querem chegar.
 
-> Os critérios abaixo são uma proposta inicial. A evolução deles acontece por [RFC](../rfcs/README.md).
+> Os critérios abaixo são uma proposta inicial. A evolução deles acontece por [RFC](../comunidade/rfcs/index.md).
 
 ## Medalhas
 
@@ -16,7 +16,7 @@ A maturidade é **gamificada por medalhas**. Ela dá aos times um caminho increm
 ## Regras
 
 - **Medalha é por subdomínio**, não por time. O time é a média (ou a pior medalha dos subdomínios *core*, a definir por cada organização).
-- **Critério verificável por ferramenta sempre que possível.** O [Scorecard](../scorecard/README.md) calcula as medalhas automaticamente; critérios humanos ("produto usa o dashboard") são declarados no design doc e revisados periodicamente.
+- **Critério verificável por ferramenta sempre que possível.** O [Scorecard](../scorecard/index.md) calcula as medalhas automaticamente; critérios humanos ("produto usa o dashboard") são declarados no design doc e revisados periodicamente.
 - **Medalha pode cair.** Se um alerta perde o runbook ou um dashboard sai da taxonomia, a medalha volta.
 - **Não é ranking de punição.** O objetivo é dar caminho, não expor times. Compare o time com ele mesmo ao longo do tempo.
 

@@ -26,7 +26,7 @@ A ideia nasce de uma necessidade prática: provar adoção em dezenas de times s
 
 | Regra | Exemplo de violação |
 | --- | --- |
-| Nome segue a [taxonomia](../framework/taxonomia.md) | `Dashboard checkout novo` |
+| Nome segue a [taxonomia](../referencia/taxonomia.md) | `Dashboard checkout novo` |
 | Tags espelham o nome | Nome diz `[Checkout]`, tag diz `checkout-api` |
 | Alerta tem runbook ligado | Link ausente ou quebrado |
 | Alerta tem painel com a mesma consulta | Consulta do alerta não aparece em nenhum painel |
@@ -36,7 +36,7 @@ A ideia nasce de uma necessidade prática: provar adoção em dezenas de times s
 
 ### 3. Maturidade
 
-Calcula a [medalha](../framework/maturidade.md) de cada subdomínio a partir das regras verificáveis e dos critérios declarados no [design doc](../framework/design-doc.md). Mostra a evolução no tempo e o que falta para a próxima medalha.
+Calcula a [medalha](../conceitos/maturidade.md) de cada subdomínio a partir das regras verificáveis e dos critérios declarados no [design doc](../guias/design-doc.md). Mostra a evolução no tempo e o que falta para a próxima medalha.
 
 ### 4. Eficiência
 
