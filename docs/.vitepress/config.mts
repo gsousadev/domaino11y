@@ -30,10 +30,11 @@ export default withMermaid(
         { text: 'Começando', link: '/comecando/introducao', activeMatch: '/comecando/' },
         {
           text: 'Framework',
-          activeMatch: '/(conceitos|guias|referencia)/',
+          activeMatch: '/(conceitos|guias|fluxo|referencia)/',
           items: [
             { text: 'Conceitos', link: '/conceitos/dominios' },
             { text: 'Guias', link: '/guias/dashboards' },
+            { text: 'Fluxo de desenvolvimento', link: '/fluxo/' },
             { text: 'Referência', link: '/referencia/taxonomia' },
           ],
         },
@@ -79,6 +80,15 @@ export default withMermaid(
             { text: 'Runbooks', link: '/guias/runbooks' },
             { text: 'Telemetria com OpenTelemetry', link: '/guias/telemetria' },
             { text: 'Design doc', link: '/guias/design-doc' },
+          ],
+        },
+        {
+          text: 'Fluxo de desenvolvimento',
+          collapsed: false,
+          items: [
+            { text: 'Visão geral', link: '/fluxo/' },
+            { text: 'Refinamento de negócio', link: '/fluxo/refinamento-de-negocio' },
+            { text: 'Refinamento técnico', link: '/fluxo/refinamento-tecnico' },
           ],
         },
         {

@@ -47,5 +47,6 @@ Veja [Maturidade](../conceitos/maturidade.md).
 ## Próximos passos
 
 - **Prata:** identifique as funcionalidades críticas e construa o N2.
-- **Ouro:** instrumente métricas de negócio a partir de eventos de domínio e construa o N3.
+- **Ouro:** mapeie as métricas de negócio no [refinamento](../fluxo/refinamento-de-negocio.md), com produto, instrumente a partir de eventos de domínio e construa o N3.
+- Leve a observabilidade para o [fluxo de desenvolvimento](../fluxo/index.md) do time, para que cada funcionalidade nova já nasça com suas métricas.
 - Leve o framework para outros times com a [estratégia de adoção](../conceitos/adocao.md).
