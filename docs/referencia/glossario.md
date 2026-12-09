@@ -11,10 +11,12 @@
 | **Domínio** | Área de negócio principal atendida pelo sistema. Sinônimo de produto em organizações orientadas a produto. |
 | **Hub and spoke** | Navegação em que um dashboard central linka os dashboards específicos e vice-versa. |
 | **Linguagem ubíqua** | Em DDD, o vocabulário comum a negócio e tecnologia. No Do11y, é o vocabulário dos nomes de artefatos e métricas. |
+| **Mapa de métricas N3** | Tabela produzida no refinamento de negócio que liga perguntas de negócio a indicadores, eventos de domínio e decisões ([refinamento de negócio](../fluxo/refinamento-de-negocio.md)). |
 | **Medalha** | Nível de maturidade de um subdomínio: Bronze, Prata, Ouro, Diamante ([maturidade](../conceitos/maturidade.md)). |
 | **MTTD / MTTR** | Tempo médio para detectar e para resolver um incidente. |
 | **N1, N2, N3** | Níveis de observabilidade: técnico, funcionalidade e negócio ([níveis](../conceitos/niveis.md)). |
 | **Pilares** | Dashboard, alerta e runbook ([pilares](../conceitos/pilares.md)). |
+| **Revisão da métrica** | Conversa, de 2 a 4 semanas após o deploy, que decide se uma métrica N3 é mantida, mudada ou removida ([fluxo](../fluxo/index.md)). |
 | **Runbook** | Documento que diz como diagnosticar e agir quando um alerta dispara ([runbooks](../guias/runbooks.md)). |
 | **Safety net** | Alerta de limiar estático que complementa um baseline, para pegar problemas que o baseline "normaliza". |
 | **Scorecard** | Ferramenta do ecossistema que mede adoção, conformidade, maturidade e eficiência ([Scorecard](../scorecard/index.md)). |

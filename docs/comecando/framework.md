@@ -26,6 +26,7 @@ Comece pela [visão e princípios](./visao.md). Depois, siga o plano que interes
 | [Runbooks](../guias/runbooks.md) | Template e regras de um runbook acionável |
 | [Telemetria com OpenTelemetry](../guias/telemetria.md) | Convenções de métricas, atributos de domínio e batch jobs |
 | [Design doc simplificado](../guias/design-doc.md) | Template para planejar a observabilidade de um domínio |
+| [Fluxo de desenvolvimento](../fluxo/index.md) | Onde a observabilidade entra no refinamento, na implementação e na revisão; mapa de métricas N3 |
 | [Exemplo completo](./exemplo.md) | Um domínio fictício do zero até a medalha Ouro |
 
 ## O framework em uma frase

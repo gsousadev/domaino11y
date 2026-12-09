@@ -49,4 +49,5 @@ O que este domínio faz diferente do padrão, e por quê.
 
 - Curto: se passar de duas páginas, quebre por subdomínio.
 - Revisado a cada mudança relevante do domínio ou a cada ciclo de planejamento.
+- A seção 3 (indicadores de negócio) é alimentada pelos [mapas de métricas N3](../fluxo/refinamento-de-negocio.md) feitos no refinamento de cada funcionalidade.
 - Mudança de padrão do framework não vai no design doc; vai em [RFC](../comunidade/rfcs/index.md).
