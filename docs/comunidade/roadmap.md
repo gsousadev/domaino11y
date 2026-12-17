@@ -13,7 +13,6 @@ Princípio que guia a v0.2: **a IA gera, o pipeline audita, a observabilidade pr
 
 ## Decisões em aberto
 
-- Licença.
 - Idioma da documentação (hoje pt-BR; avaliar versão em inglês).
 - Nome definitivo do Scorecard.
 - Domínio do exemplo de referência (hoje: Pedidos › Checkout de um e-commerce fictício).
