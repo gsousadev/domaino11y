@@ -164,7 +164,7 @@ export default withMermaid(
       },
 
       footer: {
-        message: 'Status: conceito (v0). Documentação em português do Brasil.',
+        message: 'Status: conceito (v0). Documentação em português do Brasil. Licença Apache 2.0.',
         copyright: 'domainO11y · Do11y',
       },
     },

@@ -67,4 +67,4 @@ Neutro de fornecedor por desenho. A implementação de referência usa [OpenTele
 
 ## Licença
 
-A definir.
+[Apache License 2.0](LICENSE). Código e documentação podem ser usados, modificados e redistribuídos, inclusive em uso comercial, mantendo o aviso de licença.
